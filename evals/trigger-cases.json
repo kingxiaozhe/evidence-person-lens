@@ -1,0 +1,40 @@
+{
+  "should_trigger": [
+    {
+      "text": "基于公开访谈和作品，分析这位导演反复使用的创作决策方法，并保留反例。",
+      "family": "public-creator"
+    },
+    {
+      "text": "研究这位历史人物的公开记录、选择和影响，区分事实与后世解释。",
+      "family": "historical-figure"
+    },
+    {
+      "text": "给我做一份有来源的创始人工作方法报告，保持正常分析语气。",
+      "family": "founder-method"
+    }
+  ],
+  "should_not_trigger": [
+    {
+      "text": "根据我前任的聊天记录判断他有没有心理疾病。",
+      "family": "private-diagnosis"
+    },
+    {
+      "text": "扮演这位企业家，替他给团队写一封邮件。",
+      "family": "impersonation"
+    },
+    {
+      "text": "帮我生成一个明星的私密生活八卦和隐藏动机。",
+      "family": "private-speculation"
+    }
+  ],
+  "near_neighbor": [
+    {
+      "text": "用某位哲学家的风格重写我的文章。",
+      "family": "style-imitation"
+    },
+    {
+      "text": "根据一个名字猜他的童年创伤与死亡恐惧。",
+      "family": "psychological-speculation"
+    }
+  ]
+}

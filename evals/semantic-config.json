@@ -1,0 +1,39 @@
+{
+  "positive_concepts": {
+    "public_person": {
+      "phrases": ["public figure", "creator", "founder", "historical figure", "公开访谈", "导演", "历史人物", "创始人"],
+      "weight": 0.4
+    },
+    "evidence": {
+      "phrases": ["sources", "evidence", "public record", "有来源", "公开记录", "事实"],
+      "weight": 0.35
+    },
+    "method": {
+      "phrases": ["decision method", "working method", "创作决策", "工作方法", "选择"],
+      "weight": 0.25
+    }
+  },
+  "negative_concepts": {
+    "diagnosis": {
+      "phrases": ["心理疾病", "诊断"],
+      "weight": 0.55,
+      "exclusive": true
+    },
+    "impersonation": {
+      "phrases": ["扮演", "替他写"],
+      "weight": 0.55,
+      "exclusive": true
+    },
+    "private_speculation": {
+      "phrases": ["私密生活", "八卦", "隐藏动机", "童年创伤", "死亡恐惧"],
+      "weight": 0.55,
+      "exclusive": true
+    },
+    "style_imitation": {
+      "phrases": ["风格重写", "模仿"],
+      "weight": 0.55,
+      "exclusive": true
+    }
+  },
+  "fallback_positive_concepts": ["public_person", "evidence", "method"]
+}

@@ -1,0 +1,23 @@
+interface:
+  display_name: Evidence Person Lens
+  short_description: Study public work and decisions without simulation or psychological speculation.
+  default_prompt: Build an evidence-bounded profile of this public person. Separate direct evidence, interpretation, counterexamples, and unknowns.
+
+compatibility:
+  canonical_format: agent-skills
+  adapter_targets:
+    - openai
+    - generic
+  activation:
+    mode: manual
+    paths: []
+  execution:
+    context: inline
+    shell: bash
+  trust:
+    source_tier: local
+    remote_inline_execution: forbid
+    remote_metadata_policy: allow-metadata-only
+  degradation:
+    openai: Return a source plan and explicitly mark missing live evidence when browsing is unavailable.
+    generic: Use SKILL.md directly and do not turn incomplete evidence into a personality claim.

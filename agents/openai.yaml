@@ -1,0 +1,4 @@
+interface:
+  display_name: Evidence Person Lens
+  short_description: Study public work and decisions without simulation or psychological speculation.
+  default_prompt: Build an evidence-bounded profile of this public person. Separate direct evidence, interpretation, counterexamples, and unknowns.
